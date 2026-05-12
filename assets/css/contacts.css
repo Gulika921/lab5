@@ -1,0 +1,613 @@
+.contacts-page {
+    min-height: 2379px;
+}
+
+.contacts-hero {
+    position: relative;
+    height: 830px;
+    overflow: hidden;
+    background: #050505;
+}
+
+.contacts-hero-img {
+    position: absolute;
+    left: 0;
+    top: -18px;
+    width: 1512px;
+    height: 867px;
+    object-fit: cover;
+    filter: grayscale(1);
+}
+
+.contacts-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.42);
+}
+
+.brand-light {
+    color: #fff;
+}
+
+.brand-light img {
+    filter: brightness(0) invert(1);
+}
+
+.contacts-nav a {
+    color: #bdbec2;
+}
+
+.contacts-nav a.active {
+    color: #fff;
+}
+
+.hero-contact-content {
+    position: absolute;
+    left: 734px;
+    top: 261px;
+    width: 620px;
+    color: #fff;
+}
+
+.contact-hero-line {
+    position: absolute;
+    left: 0;
+    top: 10px;
+    width: 0;
+    height: 335px;
+    border-left: 4px solid #fff;
+}
+
+.hero-contact-content h1 {
+    margin: 0 0 22px 28px;
+    width: 599px;
+    font-size: 64px;
+    line-height: 77px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.hero-contact-content p {
+    margin: 0 0 31px 31px;
+    width: 589px;
+    font-size: 18px;
+    line-height: 22px;
+    font-weight: 500;
+}
+
+.join-btn {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 152px;
+    width: 450px;
+    height: 70px;
+    color: #fff;
+    text-decoration: none;
+    font-size: 24px;
+    line-height: 29px;
+    font-weight: 500;
+    border: 1px solid #fff;
+}
+
+.join-btn::after {
+    content: "";
+    position: absolute;
+    left: -16px;
+    top: -13px;
+    width: 450px;
+    height: 70px;
+    border: 1px solid #fff;
+}
+
+.location-section {
+    position: relative;
+    height: 569px;
+    background: #fff;
+}
+
+.contact-watermark {
+    position: absolute;
+    left: 24px;
+    top: 32px;
+    width: 2012px;
+    margin: 0;
+    color: rgba(0, 0, 0, 0.15);
+    font-size: 170px;
+    line-height: 204px;
+    font-weight: 800;
+    white-space: nowrap;
+    pointer-events: none;
+}
+
+.location-copy {
+    position: absolute;
+    left: 33px;
+    top: 143px;
+    width: 628px;
+    z-index: 2;
+}
+
+.location-copy .section-kicker {
+    margin: 0 0 17px -9px;
+    font-size: 24px;
+    line-height: 29px;
+    font-weight: 800;
+}
+
+.location-copy h2 {
+    margin: 0 0 31px 0;
+    font-size: 64px;
+    line-height: 77px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.location-copy p {
+    width: 586px;
+    margin: 0 0 30px 0;
+    font-size: 18px;
+    line-height: 22px;
+    font-weight: 500;
+}
+
+.location-copy strong {
+    display: block;
+    width: 588px;
+    font-size: 18px;
+    line-height: 22px;
+    font-weight: 800;
+}
+
+.map-img {
+    position: absolute;
+    left: 766px;
+    top: 134px;
+    width: 662px;
+    height: 359px;
+    object-fit: cover;
+    z-index: 2;
+}
+
+.phone-hours-section {
+    position: relative;
+    height: 619px;
+    background: #fff;
+    overflow: hidden;
+}
+
+.outside-img {
+    position: absolute;
+    left: 36px;
+    top: 75px;
+    width: 662px;
+    height: 359px;
+    object-fit: cover;
+    z-index: 2;
+}
+
+.phone-copy {
+    position: absolute;
+    left: 746px;
+    top: 111px;
+    width: 345px;
+    z-index: 2;
+}
+
+.phone-copy h2,
+.hours-copy h2 {
+    margin: 0 0 23px 0;
+    font-size: 24px;
+    line-height: 29px;
+    font-weight: 800;
+}
+
+.phone-copy p,
+.hours-copy p {
+    margin: 0;
+    font-size: 18px;
+    line-height: 22px;
+    font-weight: 500;
+}
+
+.hours-copy {
+    position: absolute;
+    left: 1121px;
+    top: 270px;
+    width: 345px;
+    z-index: 2;
+}
+
+.bottom-watermark {
+    position: absolute;
+    left: 126px;
+    top: 332px;
+    width: 2012px;
+    margin: 0;
+    color: rgba(0, 0, 0, 0.15);
+    font-size: 170px;
+    line-height: 204px;
+    font-weight: 800;
+    white-space: nowrap;
+    pointer-events: none;
+}
+
+.contacts-footer {
+    margin-top: 0;
+}
+
+@media (max-width: 1200px) {
+    .hero-contact-content { left: 600px; }
+    .map-img { left: 690px; width: 570px; }
+    .outside-img { width: 580px; }
+    .phone-copy { left: 660px; }
+    .hours-copy { left: 980px; }
+}
+
+/* Contact page logo fix */
+.contacts-hero .brand-light,
+.contacts-hero .brand-light .brand-circle,
+.contacts-hero .brand-light .brand-circle text,
+.contacts-hero .brand-light .brand-circle textPath {
+    color: #ffffff !important;
+    fill: #ffffff !important;
+}
+
+.contacts-hero .brand-light .brand-circle text {
+    font-size: 8.5px;
+    font-weight: 800;
+    letter-spacing: .7px;
+}
+
+.contacts-hero .brand-light .brand-mark-img {
+    filter: none !important;
+    width: 68px;
+    height: 60px;
+    left: 18px;
+    top: 22px;
+    object-fit: contain;
+}
+
+/* Responsive layout for medium desktop screens */
+body { overflow-x: hidden; }
+
+@media (min-width: 992px) and (max-width: 1199.98px) {
+    .contacts-page { min-width: 992px; min-height: auto; }
+
+    .contacts-hero { height: 760px; }
+    .contacts-hero-img { width: 100%; height: 790px; object-fit: cover; }
+    .hero-contact-content { left: 500px; top: 235px; width: 455px; }
+    .hero-contact-content h1 { width: 435px; font-size: 52px; line-height: 62px; margin-left: 25px; }
+    .hero-contact-content p { width: 430px; font-size: 16px; line-height: 20px; margin-left: 28px; }
+    .contact-hero-line { height: 300px; }
+    .join-btn { margin-left: 95px; width: 330px; height: 58px; font-size: 20px; }
+    .join-btn::after { width: 330px; height: 58px; }
+
+    .location-section { height: 560px; }
+    .contact-watermark { left: 20px; top: 45px; font-size: 110px; line-height: 135px; }
+    .location-copy { left: 35px; top: 135px; width: 435px; }
+    .location-copy h2 { width: 430px; font-size: 48px; line-height: 58px; }
+    .location-copy p { width: 420px; font-size: 16px; line-height: 20px; }
+    .location-copy strong { width: 430px; font-size: 16px; line-height: 20px; }
+    .map-img { left: 510px; top: 145px; width: 450px; height: 300px; }
+
+    .phone-hours-section { height: 570px; }
+    .outside-img { left: 36px; top: 85px; width: 520px; height: 330px; }
+    .phone-copy { left: 600px; top: 110px; width: 300px; }
+    .hours-copy { left: 600px; top: 315px; width: 300px; }
+    .phone-copy h2, .hours-copy h2 { font-size: 22px; line-height: 27px; }
+    .phone-copy p, .hours-copy p { font-size: 16px; line-height: 20px; }
+    .bottom-watermark { left: 80px; top: 345px; font-size: 110px; line-height: 135px; }
+
+    .contacts-footer { height: 301px; }
+}
+
+/* Dark fixed panel for the contacts hero/navigation */
+body::before {
+    background: rgba(8, 8, 8, 0.86);
+    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.34);
+}
+
+.contacts-nav a,
+.contacts-nav a.active {
+    color: #fff;
+    text-shadow: none;
+}
+
+.contacts-nav a.active {
+    border-bottom: 2px solid #fff;
+    padding-bottom: 5px;
+}
+
+/* Final contacts navigation behavior: no dark panel at page top, dark panel appears after scrolling */
+body::before {
+    opacity: 0 !important;
+    transform: translateY(-100%) !important;
+    background: rgba(8, 8, 8, 0.88) !important;
+    transition: opacity 0.28s ease, transform 0.28s ease !important;
+}
+
+body.nav-panel-visible::before {
+    opacity: 1 !important;
+    transform: translateY(0) !important;
+}
+
+body:not(.nav-panel-visible) .contacts-nav a {
+    color: #bdbec2 !important;
+    border-bottom: none !important;
+    padding-bottom: 0 !important;
+}
+
+body:not(.nav-panel-visible) .contacts-nav a.active {
+    color: #fff !important;
+}
+
+body.nav-panel-visible .contacts-nav a,
+body.nav-panel-visible .contacts-nav a.active {
+    color: #fff !important;
+    text-shadow: none !important;
+}
+
+body.nav-panel-visible .contacts-nav a.active {
+    border-bottom: 2px solid #fff !important;
+    padding-bottom: 5px !important;
+}
+
+/* ===== LAB 5 MOBILE ADDITION ONLY (desktop LR4 layout remains unchanged) ===== */
+@media (max-width: 991.98px) {
+    .contacts-page {
+        min-height: 0 !important;
+    }
+
+    .contacts-hero {
+        height: 680px !important;
+        min-height: 680px !important;
+        background: #050505 !important;
+    }
+
+    .contacts-hero-img {
+        left: 0 !important;
+        top: 0 !important;
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: cover !important;
+        filter: grayscale(1) brightness(.72) !important;
+    }
+
+    .contacts-hero-overlay {
+        background: linear-gradient(90deg, rgba(0,0,0,.82), rgba(0,0,0,.4)) !important;
+    }
+
+    .contacts-hero .brand,
+    .contacts-hero .brand-light {
+        position: fixed !important;
+        left: 20px !important;
+        top: 18px !important;
+        width: 74px !important;
+        height: 74px !important;
+        z-index: 1200 !important;
+        color: #ffffff !important;
+    }
+
+    .contacts-page .menu-toggle {
+        background: rgba(5, 5, 5, 0.82) !important;
+        border-color: rgba(255,255,255,.85) !important;
+    }
+
+    .contacts-page .menu-toggle span {
+        background: #ffffff !important;
+    }
+
+    body.mobile-menu-open .contacts-nav,
+    body.mobile-menu-open:not(.nav-panel-visible) .contacts-nav,
+    body.mobile-menu-open.nav-panel-visible .contacts-nav {
+        display: flex !important;
+    }
+
+    body.mobile-menu-open .contacts-nav a,
+    body.mobile-menu-open .contacts-nav a.active,
+    body.mobile-menu-open:not(.nav-panel-visible) .contacts-nav a,
+    body.mobile-menu-open:not(.nav-panel-visible) .contacts-nav a.active,
+    body.mobile-menu-open.nav-panel-visible .contacts-nav a,
+    body.mobile-menu-open.nav-panel-visible .contacts-nav a.active {
+        color: #ffffff !important;
+        border-bottom: 1px solid rgba(255,255,255,.22) !important;
+        padding: 15px 12px !important;
+    }
+
+    .hero-contact-content {
+        left: 22px !important;
+        right: 22px !important;
+        top: 165px !important;
+        width: auto !important;
+        max-width: 560px !important;
+        color: #ffffff !important;
+    }
+
+    .contact-hero-line {
+        left: 0 !important;
+        top: 8px !important;
+        height: 275px !important;
+        border-left-width: 3px !important;
+    }
+
+    .hero-contact-content h1 {
+        width: auto !important;
+        margin: 0 0 22px 22px !important;
+        font-size: clamp(42px, 12vw, 64px) !important;
+        line-height: 1.08 !important;
+        letter-spacing: -1px !important;
+    }
+
+    .hero-contact-content p {
+        width: auto !important;
+        margin: 0 0 28px 24px !important;
+        font-size: 16px !important;
+        line-height: 1.55 !important;
+    }
+
+    .join-btn,
+    .join-btn::after {
+        width: 260px !important;
+        height: 54px !important;
+        font-size: 18px !important;
+    }
+
+    .join-btn {
+        margin-left: 24px !important;
+    }
+
+    .join-btn::after {
+        left: -10px !important;
+        top: -9px !important;
+    }
+
+    .location-section,
+    .phone-hours-section {
+        height: auto !important;
+        min-height: 0 !important;
+        padding: 56px 22px !important;
+        overflow: hidden !important;
+    }
+
+    .contact-watermark,
+    .bottom-watermark {
+        display: none !important;
+    }
+
+    .location-copy,
+    .map-img,
+    .outside-img,
+    .phone-copy,
+    .hours-copy {
+        position: relative !important;
+        left: auto !important;
+        top: auto !important;
+        right: auto !important;
+        bottom: auto !important;
+        width: 100% !important;
+        max-width: 560px !important;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+
+    .location-copy h2 {
+        width: 100% !important;
+        font-size: clamp(38px, 11vw, 58px) !important;
+        line-height: 1.1 !important;
+        letter-spacing: -1px !important;
+    }
+
+    .location-copy p,
+    .location-copy strong,
+    .phone-copy p,
+    .hours-copy p {
+        width: 100% !important;
+        font-size: 16px !important;
+        line-height: 1.55 !important;
+    }
+
+    .map-img,
+    .outside-img {
+        height: auto !important;
+        margin-top: 28px !important;
+        object-fit: cover !important;
+    }
+
+    .phone-copy,
+    .hours-copy {
+        margin-top: 28px !important;
+        text-align: left !important;
+    }
+
+    .phone-copy h2,
+    .hours-copy h2 {
+        font-size: 24px !important;
+        line-height: 1.3 !important;
+    }
+
+    .contacts-footer {
+        margin-top: 0 !important;
+    }
+}
+
+
+/* ===== PATCH: dark mobile top panel for contacts page ===== */
+@media (max-width: 991.98px) {
+    body::after {
+        content: "" !important;
+        position: fixed !important;
+        top: 0 !important;
+        left: 0 !important;
+        right: 0 !important;
+        height: 104px !important;
+        background: linear-gradient(180deg, rgba(8,8,8,0.96) 0%, rgba(18,18,18,0.92) 100%) !important;
+        box-shadow: 0 10px 26px rgba(0, 0, 0, 0.32) !important;
+        z-index: 1100 !important;
+        pointer-events: none !important;
+    }
+
+    .contacts-page .menu-toggle {
+        background: rgba(10, 10, 10, 0.88) !important;
+        border-color: rgba(255,255,255,.78) !important;
+    }
+
+    .contacts-nav,
+    body:not(.nav-panel-visible) .contacts-nav,
+    body.nav-panel-visible .contacts-nav {
+        background: rgba(8, 8, 8, 0.97) !important;
+        border: 1px solid rgba(255, 255, 255, 0.20) !important;
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.26) !important;
+    }
+
+    .contacts-nav a,
+    .contacts-nav a.active,
+    body:not(.nav-panel-visible) .contacts-nav a,
+    body:not(.nav-panel-visible) .contacts-nav a.active,
+    body.nav-panel-visible .contacts-nav a,
+    body.nav-panel-visible .contacts-nav a.active {
+        color: #fff !important;
+        border-bottom: 1px solid rgba(255,255,255,.18) !important;
+    }
+}
+
+/* ===== FINAL FIX: mobile header panel hidden at the top, visible only after scroll ===== */
+@media (max-width: 991.98px) {
+    body::after {
+        opacity: 0 !important;
+        transform: translateY(-105%) !important;
+        transition: opacity 0.28s ease, transform 0.28s ease !important;
+    }
+
+    body.nav-panel-visible::after {
+        opacity: 1 !important;
+        transform: translateY(0) !important;
+    }
+}
+
+
+/* ===== LAB 5 OPTIMIZATION PATCH: larger touch areas, same visual arrangement ===== */
+.social-hero a,
+.footer-social a,
+.mobile-social-row a,
+.social-row a {
+    min-width: 44px;
+    min-height: 44px;
+    margin: -10px;
+}
+
+.menu-toggle,
+.sale-btn,
+.double-button,
+.join-btn {
+    min-height: 44px;
+}
+
+.phone-copy a,
+.footer-address a[href^="tel:"],
+.footer-contact a[href^="tel:"] {
+    color: inherit;
+    text-decoration: none;
+}
+
